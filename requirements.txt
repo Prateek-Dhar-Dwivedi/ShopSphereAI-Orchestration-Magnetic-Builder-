@@ -1,0 +1,8 @@
+agent-framework==1.0.0b251120
+agent-framework-core==1.0.0b251120
+agent-framework-azure-ai==1.0.0b251120
+azure-identity
+python-dotenv
+pydantic
+streamlit
+pandas

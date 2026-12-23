@@ -1,0 +1,10 @@
+23/12/26
+
+- Invoice(finance data) in PDF form if given (How to protect data?)
+- (Azure or Gemini or AWS they say 30 days we remove!) or others agents... How they protect data?
+- Upto 26 connect with sir as he is busy next week!
+- 
+
+Problem Statement : (diff. types pdf(Invoice, .... any? is it Invoice, purchase order) -> model(LLM) -> Smart OCR like using agents(Data Security Issue) ->  Extarct fields )
+
+Key issue for above arch. Security factor!

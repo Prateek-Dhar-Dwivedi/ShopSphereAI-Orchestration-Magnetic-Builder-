@@ -1,0 +1,23 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & generated reports (may contain PII)
+ecommerce.db
+*.db
+*.sqlite
+reports/
+checkpoints/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+labenv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
